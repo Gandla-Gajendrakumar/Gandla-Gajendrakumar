@@ -14,7 +14,6 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Lead+Data+Engineer+%26+BI+Expert;GenAI+Expert+%7C+Prompt+Engineer;Vibe+Coder+%7C+Product+Owner;11%2B+Years+Turning+Data+Into+Decisions" alt="Typing SVG" />
   </a>
 </p>
----
  
 ## 🚀 About Me
  
