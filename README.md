@@ -2,7 +2,7 @@
   Hi 👋, I'm Gandla Gajendra Kumar
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="waving hand" />
 </h1>
-<h3 align="center">Lead Data Engineer & BI Expert | GenAI Expert | Prompt Engineer | Vibe Coder | Product Owner</h3>
+<h3 align="center">Lead Data Engineer & BI Expert | GenAI Expert | Prompt Engineer | Vibe Coder | Product Owner | Loop Engineer</h3>
  
 <p align="center">
   <a href="https://github.com/Gandla-Gajendrakumar">
@@ -24,7 +24,7 @@ I'm a **Lead Data Engineer & BI Expert** with **11+ years** of experience buildi
 - 🧠 I speak fluent **data + AI** — bridging complex pipelines, LLMs, and real business outcomes.
 - 🎯 As a **Product Owner**, I turn ambiguous requirements into shipped, high-impact deliverables.
 - ⚡ Forever a **Vibe Coder** — pragmatic, fast, and obsessed with clean, elegant solutions.
----
+
  
 ## 🛠️ Tech Stack
  
